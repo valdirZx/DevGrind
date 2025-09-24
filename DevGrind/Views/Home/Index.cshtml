@@ -1,0 +1,128 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<section id="inicio" class="container py-5"> 
+    <div class="row align-items-center">
+<div class="col-12 col-md-7 text-center text-md-start" style="background: white; padding: 20px">
+<h1 class="display-4 fw-bold">O combustível para suas melhores linhas de código.</h1>
+<p class="lead">DevGrind é um café de graos especiais, torrado artesanalmente para maximizar o foco e a energia de desenvolvedores e profissionais da tecnologia.</p>
+<a href="#Planos" class="btn btn-primary btn-lg mt-2">Quero o meu!</a>
+</div>
+
+<div class="col-12 col-md-5 img-fluid" style=" border: 1px;">
+    <img src="img/cafe-pacote.jpg" alt="Alternate Text" style="max-height:260px"/>
+    </div>
+    </div>
+</section>
+
+<section id="diferenciais" class="bg-light py-5">
+    <div class="container" style="background-color: beige">
+        <br />
+        <h2 class="text-center mb-5">Por que escolher o Café DevGrind?</h2>
+        <div class="row text-center">
+            <div class="col-12 col-md-4 mb-4 mb-md-0">
+                <div class="mb-2" style="font-size:2rem;">☕</div>
+                <h5>Máximo Foco</h5>
+                <p>Grãos de café com torra potencializada e cafeína de forma estável, sem picos de ansiedade.</p>
+            </div>
+            <div class="col-12 col-md-4 mb-4 mb-md-0">
+                <div class="mb-2" style="font-size:2rem;">🌱</div>
+                <h5>Origem Sustentável</h5>
+                <p>Produtos de origem sustentável e comércio justo, respeitando o meio ambiente.</p>
+            </div>
+            <div class="col-12 col-md-4 mb-4 mb-md-0">
+                <div class="mb-2" style="font-size:2rem;">🚚</div>
+                <h5>Entrega Rápida</h5>
+                <p>Receba seu café recém-torrado na sua casa ou escritório, sem complicações.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<br />
+<section id="planos" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Nossos Planos de Assinatura</h2>
+
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 shadow-sm plano-card">
+                    <div class="card-header bg-white text-center fw-bold">Plano Dev Jr.</div>
+                    <div class="card-body text-center">
+                        <h3 class="card-title mb-2">R$ 49,90<small class="text-muted fs-6">/mês</small></h3>
+                        <p class="card-text mb-1">250g de café especial por mês</p>
+                        <p class="card-text mb-1">Grãos moídos ou inteiros</p>
+                        <p class="card-text mb-3">Acesso à comunidade</p>
+                        <a href="#" class="btn btn-outline-primary">Assinar Agora</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 shadow-sm border-primary plano-card destaque">
+                    <div class="card-header bg-white text-center fw-bold text-primary">Plano Pleno</div>
+                    <div class="card-body text-center">
+                        <h3 class="card-title mb-2 text-primary">R$ 89,90<small class="text-muted fs-6">/mês</small></h3>
+                        <p class="card-text mb-1">500g de café especial por mês</p>
+                        <p class="card-text mb-1">Dois perfis de torra diferentes</p>
+                        <p class="card-text mb-3">Brindes exclusivos e acesso à comunidade</p>
+                        <a href="#" class="btn btn-primary">Assinar Agora</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 shadow-sm plano-card">
+                    <div class="card-header bg-white text-center fw-bold">Plano Sênior</div>
+                    <div class="card-body text-center">
+                        <h3 class="card-title mb-2">R$ 129,90<small class="text-muted fs-6">/mês</small></h3>
+                        <p class="card-text mb-1">1kg de café especial por mês</p>
+                        <p class="card-text mb-1">Acesso a micro-lotes raros</p>
+                        <p class="card-text mb-3">Suporte prioritário e todos os benefícios anteriores</p>
+                        <a href="#" class="btn btn-outline-primary">Assinar Agora</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<div class="container" id="contatos" style="background: white;margin: auto; padding: 20px; text-align: center">
+    <h1 class="display-4 fw-bold">Ficou com alguma dúvida?</h1>
+    <p class="lead">Nossa equipe está pronta para te ajudar.</p>
+    <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#contatoModal">
+        Abrir Formulario de Contato
+    </button>
+</div>
+
+<div class="modal fade" id="contatoModal" tabindex="-1" aria-labelledby="contatoModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form>
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contatoModalLabel">Formulário de Contato</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input type="text" class="form-control" id="nome" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label">Mensagem</label>
+                        <textarea class="form-control" id="mensagem" rows="3" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-success">Enviar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
